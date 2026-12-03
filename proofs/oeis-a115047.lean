@@ -1,6 +1,5 @@
 import OMAStatements.S_oeis_a115047
 import Mathlib.Algebra.BigOperators.Ring.Finset
-import Mathlib.Data.Nat.Choose.Dvd
 import Mathlib.Tactic.NormNum.Prime
 import Mathlib.Tactic.Ring
 

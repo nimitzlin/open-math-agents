@@ -1,7 +1,5 @@
 import OMAStatements.S_mo_292522
-import Mathlib
 
-open scoped LinearAlgebra.Projectivization
 
 theorem OMA.solution : type_of% @OMA.S_mo_292522.main := by
   rintro ⟨n, f, hf⟩
